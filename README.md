@@ -33,7 +33,7 @@ My semester capstone project demonstrating Linux commands, Bash scripting, REST 
 
 - [GitHub](https://github.com/luffy1301)
 - [Linkedin](https://www.linkedin.com/in/harsh-singh-009176431/)
-- 
+
 👋
 
 <!--
